@@ -259,7 +259,7 @@ footer a{color:var(--sub)}
 
 <section style="padding-top:40px"><div class="wrap">
   <div class="stats reveal">
-    <div><b data-n="6">0</b><span>home layouts, plus Liquid Glass</span></div>
+    <div><b data-n="5">0</b><span>home layouts, plus Liquid Glass</span></div>
     <div><b data-n="173">0</b><span>XGIMI settings mapped in English</span></div>
     <div><b data-n="0">0</b><span>root, flashing or system changes</span></div>
     <div><b data-n="1" data-post=" press">0</b><span>to set up the essentials</span></div>
@@ -268,19 +268,17 @@ footer a{color:var(--sub)}
 
 <section id="layouts"><div class="wrap">
   <div class="center"><div class="kicker reveal">Home screen</div>
-  <h2 class="reveal d1">Six ways to <b>come home</b></h2>
+  <h2 class="reveal d1">Five ways to <b>come home</b></h2>
   <p class="sec-lead reveal d2">Artwork-first layouts built for a 100-inch wall and a remote, not a phone. Every one shows what you're watching, your apps and your inputs, in English, with a clock and weather that know where you are.</p></div>
   <div class="switch reveal d2">
     <div class="tabs" id="tabs">
       <button class="tab on"><b>Cinema</b><span>Spotlight art fading into rows</span><i class="bar"></i></button>
-      <button class="tab"><b>Full-screen art</b><span>The focused title fills the wall</span><i class="bar"></i></button>
       <button class="tab"><b>Posters</b><span>Tall cards in every row</span><i class="bar"></i></button>
       <button class="tab"><b>Minimal</b><span>No artwork: a big clock and your rows</span><i class="bar"></i></button>
-      <button class="tab" data-imgs="4,5,6,7"><b>Metro</b><span>Giant type, a page each for watching, YouTube, apps, discover</span><i class="bar"></i></button>
+      <button class="tab" data-imgs="3,4,5,6"><b>Metro</b><span>Giant type, a page each for watching, YouTube, apps, discover</span><i class="bar"></i></button>
     </div>
     <div class="frame" id="frame">
       <img class="on" src="assets/shots/cinema.webp" alt="Cinema layout">
-      <img src="assets/shots/fullbleed.webp" alt="Full-screen art layout">
       <img src="assets/shots/posters.webp" alt="Posters layout">
       <img src="assets/shots/minimal.webp" alt="Minimal layout">
       <img src="assets/shots/metro-watching.webp" alt="Metro layout: watching page">
@@ -306,7 +304,7 @@ footer a{color:var(--sub)}
       </ul>
     </div>
     <div class="stack reveal d2">
-      <div class="shot tilt"><img src="assets/shots/fullbleed.webp" alt="Continue watching row with progress"></div>
+      <div class="shot tilt"><img src="assets/shots/metro-watching.webp" alt="Continue watching with progress"></div>
       <div class="shot tilt"><img src="assets/shots/title.webp" alt="Title sheet with rating and Trakt actions"></div>
     </div>
   </div>
@@ -545,7 +543,7 @@ const cio = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecti
 document.querySelectorAll('[data-n]').forEach(el => cio.observe(el));
 function cycler(items, imgs, ms) {
   let i = 0, timer, sub;
-  // A tab can show several pictures in turn (data-imgs="4,5,6,7"); otherwise picture k belongs to tab k.
+  // A tab can show several pictures in turn (data-imgs="3,4,5,6"); otherwise picture k belongs to tab k.
   const picks = items.map((t, j) => t.dataset.imgs ? t.dataset.imgs.split(',').map(Number) : [j]);
   const show = n => imgs.forEach((m, j) => m.classList.toggle('on', j === n));
   const go = k => { i = k; clearInterval(sub);
