@@ -1,6 +1,6 @@
 # Lanterna
 
-> Free, open-source (GPL-3.0) English home screen and companion app for the China-firmware XGIMI RS 30 Ultra Max projector (Android 14, 32-bit). No root, nothing flashed, every change reversible. Website: https://ursonor9909.github.io/lanterna-site/ . Public download and source: coming soon.
+> Free, open-source (GPL-3.0) English home screen and companion app for the China-firmware XGIMI RS 30 Ultra Max projector (Android 14, 32-bit). No root, nothing flashed, every change reversible. Website: https://lanternatv.github.io/ . Public download and source: coming soon.
 
 ## What it does
 - Home screen: five layouts (Cinema, Posters, Minimal, Metro, Classic) plus a Liquid Glass style; clock, weather, inputs, apps; 16 accent colours; lantern opening animation.
