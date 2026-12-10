@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ursonor9909.github.io/lanterna-site/sitemap.xml
