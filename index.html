@@ -577,12 +577,12 @@ addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('
 const cv = document.getElementById('embers'), cx = cv.getContext('2d'); let W, H; const P = [], dpr = devicePixelRatio || 1;
 function size() { W = cv.width = cv.offsetWidth * dpr; H = cv.height = cv.offsetHeight * dpr; }
 size(); addEventListener('resize', size);
-for (let k = 0; k < 46; k++) P.push({x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, v: .0004 + Math.random() * .0011, a: Math.random() * 6.28, o: .15 + Math.random() * .45});
+for (let k = 0; k < 14; k++) P.push({x: Math.random(), y: Math.random(), r: 5 + Math.random() * 9, v: .00006 + Math.random() * .00014, a: Math.random() * 6.28, o: .035 + Math.random() * .06});
 let heroVisible = true;
 new IntersectionObserver(es => { heroVisible = es[0].isIntersecting; if (heroVisible && !reduce) requestAnimationFrame(tick); }).observe(cv);
 function tick() { cx.clearRect(0, 0, W, H);
-  for (const p of P) { p.y -= p.v; p.a += .01; if (p.y < -.05) { p.y = 1.05; p.x = Math.random(); }
-    const x = (p.x + Math.sin(p.a) * .01) * W, y = p.y * H, rr = p.r * 6 * dpr, g = cx.createRadialGradient(x, y, 0, x, y, rr);
+  for (const p of P) { p.y -= p.v; p.a += .002; if (p.y < -.15) { p.y = 1.15; p.x = Math.random(); }
+    const x = (p.x + Math.sin(p.a) * .03) * W, y = p.y * H, rr = p.r * 6 * dpr, g = cx.createRadialGradient(x, y, 0, x, y, rr);
     g.addColorStop(0, `rgba(255,140,110,${p.o})`); g.addColorStop(1, 'rgba(255,140,110,0)'); cx.fillStyle = g; cx.beginPath(); cx.arc(x, y, rr, 0, 6.28); cx.fill(); }
   if (!reduce && heroVisible) requestAnimationFrame(tick); }
 tick();
