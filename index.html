@@ -87,25 +87,25 @@ nav .btn{padding:8px 16px;font-size:13px}
 .eyebrow{color:var(--red2);font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase}
 h1{font-size:clamp(40px,6.4vw,84px);line-height:1.02;font-weight:300;margin:16px 0 20px;letter-spacing:-1.5px}
 h1 b{font-weight:650;background:linear-gradient(90deg,#fff,var(--cream) 40%,var(--red2));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1 .w{display:inline-block;opacity:0;transform:translateY(24px);filter:blur(8px);animation:rise .9s var(--ease) forwards}
+h1 .w{display:inline-block;opacity:0;transform:translateY(28px);animation:rise 1s var(--ease) forwards}
 .lead{color:var(--sub);font-size:clamp(17px,1.7vw,21px);max-width:680px;margin:0 auto}
 .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:30px}
 .pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:22px}
 .pills span{font-size:12.5px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:rgba(255,255,255,.02)}
 .stage{position:relative;margin:64px auto 0;max-width:1080px;perspective:1600px}
 .beam{position:absolute;left:50%;top:-140px;width:140%;height:calc(100% + 140px);transform:translateX(-50%);background:conic-gradient(from 180deg at 50% 0%,transparent 0deg 156deg,rgba(255,236,220,.06) 168deg,rgba(255,236,220,.09) 180deg,rgba(255,236,220,.06) 192deg,transparent 204deg);pointer-events:none}
-.screen{position:relative;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 50px 100px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07);transform:rotateX(18deg) scale(.92);transform-origin:50% 100%;will-change:transform}
+.screen{position:relative;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 70px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07);transform:rotateX(18deg) scale(.92);transform-origin:50% 100%;will-change:transform}
 .screen img{width:100%;height:100%;object-fit:cover}
 .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.04),transparent 30%);pointer-events:none}
 .scroll-hint{display:flex;justify-content:center;margin-top:36px;color:var(--dim);font-size:12px;letter-spacing:.15em;text-transform:uppercase;gap:10px;align-items:center}
 .scroll-hint i{width:1px;height:28px;background:linear-gradient(var(--dim),transparent);animation:drop 2s ease-in-out infinite}
-section{position:relative;padding:120px 0}
+section{position:relative;padding:120px 0;content-visibility:auto;contain-intrinsic-size:auto 900px}
 .kicker{color:var(--red2);font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
 h2{font-size:clamp(32px,4.2vw,54px);font-weight:300;line-height:1.08;margin:0 0 18px;letter-spacing:-.8px}
 h2 b{font-weight:650}
 .sec-lead{color:var(--sub);max-width:720px;font-size:18px;margin:0 0 44px}
 .center{text-align:center}.center .sec-lead{margin-left:auto;margin-right:auto}
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}
@@ -118,9 +118,9 @@ h2 b{font-weight:650}
 .tab.on{background:rgba(255,255,255,.04);border-color:var(--line)}
 .tab .bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red)}
 .tab.on .bar{animation:fill 5s linear forwards}
-.frame{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#000;box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07)}
-.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s var(--ease),transform 1.4s var(--ease);cursor:zoom-in}
-.frame img.on{opacity:1;transform:none}
+.frame{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#000;box-shadow:0 24px 60px -24px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07);transform:translateZ(0)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;cursor:zoom-in}
+.frame img.on{opacity:1}
 .feat{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center;margin-bottom:140px}
 .feat:last-child{margin-bottom:0}
 .feat.flip{grid-template-columns:1.25fr 1fr}.feat.flip .txt{order:2}
@@ -129,10 +129,10 @@ h2 b{font-weight:650}
 ul.dots{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 ul.dots li{position:relative;padding-left:26px;color:#d9d0c7;font-size:15px}
 ul.dots li::before{content:"";position:absolute;left:4px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px rgba(230,57,70,.6)}
-.shot{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07);cursor:zoom-in;transform:perspective(1400px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .5s var(--ease)}
+.shot{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07);cursor:zoom-in;transform:perspective(1400px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .5s var(--ease)}
 .shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .stack{position:relative;padding-bottom:12%}
-.stack .shot+.shot{position:absolute;width:62%;right:-6%;bottom:0;box-shadow:0 30px 80px -10px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.12)}
+.stack .shot+.shot{position:absolute;width:62%;right:-6%;bottom:0;box-shadow:0 20px 50px -10px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12)}
 .badge{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red2);border:1px solid rgba(255,107,94,.3);border-radius:999px;padding:3px 10px;margin-bottom:14px;font-weight:600}
 .band{background:linear-gradient(180deg,transparent,var(--bg2) 18%,var(--bg2) 82%,transparent)}
 .voice{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -207,13 +207,17 @@ footer a{color:var(--sub)}
 .press::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--red) calc(var(--p,0)*1%),rgba(255,255,255,.08) 0);-webkit-mask:radial-gradient(circle,transparent 31px,#000 32px);mask:radial-gradient(circle,transparent 31px,#000 32px)}
 .press.done{background:var(--red);color:#fff;transition:background .25s}
 .tagline{display:inline-flex;gap:8px;margin-top:10px;flex-wrap:wrap}.tagline span{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:#d9d0c7}
+#prog{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--red),var(--red2));z-index:60;will-change:transform}
+nav .links a{position:relative}nav .links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transition:transform .35s var(--ease)}
+nav .links a.on{color:var(--text)}nav .links a.on::after{transform:scaleX(1)}
+body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
 #lb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.92);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s;cursor:zoom-out;padding:4vw}
 #lb.on{opacity:1;pointer-events:auto}
 #lb img{max-height:90vh;border-radius:10px;transform:scale(.96);transition:transform .45s var(--ease)}
 #lb.on img{transform:none}
 @keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 @keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
-@keyframes rise{to{opacity:1;transform:none;filter:none}}
+@keyframes rise{to{opacity:1;transform:none}}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @keyframes fill{to{width:100%}}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(230,57,70,.55)}100%{box-shadow:0 0 0 22px rgba(230,57,70,0)}}
@@ -230,10 +234,28 @@ footer a{color:var(--sub)}
   .stack{padding-bottom:0}.stack .shot+.shot{position:relative;width:100%;right:0;margin-top:16px}.feat{gap:32px;margin-bottom:100px}section{padding:90px 0}
   .compare{font-size:13px}.compare th,.compare td{padding:12px 6px}
 }
+@media (max-width:600px){
+  section{padding:64px 0}.sec-lead{font-size:16px;margin-bottom:28px}h2{letter-spacing:-.5px}
+  nav.solid{background:rgba(11,10,10,.97)}
+  .hero{min-height:auto;padding-bottom:36px}.stage{margin-top:40px}.scroll-hint{display:none}.hero-lamp{height:118px}.lamp{transform-origin:50% 0;scale:.8}
+  .lead{font-size:16px}.pills span{font-size:11.5px}
+  .stats div{padding:18px}.stats b{font-size:28px}.stats span{font-size:12.5px}
+  .switch{gap:16px}.tabs{gap:8px;padding:2px 2px 6px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .tab{min-width:auto;padding:9px 16px;border-radius:999px;border-color:var(--line)}.tab span{display:none}.tab b{font-size:14px;white-space:nowrap}.tab .bar{display:none}
+  .tab.on{background:var(--red);border-color:var(--red)}.tab.on b{color:#fff}
+  .feat{margin-bottom:72px;gap:22px}.feat h3{font-size:24px}ul.dots li{font-size:14.5px}
+  .vbox{padding:24px;min-height:270px}.said{font-size:21px}.marquee{margin-top:44px}.marquee span{font-size:13px;padding:8px 14px}
+  .remote{scale:.78;margin:-20px auto -30px}.map{padding:12px 14px;gap:10px}.map b{min-width:96px;font-size:14px}.map span{font-size:13px}
+  .hold{flex-direction:column;align-items:flex-start;padding:20px}
+  .steps li{padding:10px 12px}.mode{padding:24px}.card{padding:20px}
+  .compare{font-size:12px}.compare th{font-size:10.5px}
+  summary{font-size:16px}.final{padding:90px 0}
+}
 @media (max-width:600px){.grid{grid-template-columns:1fr}.wrap{padding:0 20px}.hero{padding-top:96px}.map b{min-width:100px}.map em{display:none}nav .btn{display:none}}
 </style>
 </head>
 <body>
+<div id="prog"></div>
 <nav id="nav"><div class="wrap">
   <a class="brand" href="#"><img src="assets/lantern.svg" alt="">Lanterna</a>
   <div class="links"><a href="#layouts">Home</a><a href="#watching">Watching</a><a href="#voice">Voice</a><a href="#settings">English settings</a><a href="#remote">Remote</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
@@ -257,7 +279,7 @@ footer a{color:var(--sub)}
     </div>
     <div class="stage reveal d2">
       <div class="beam"></div>
-      <div class="screen" id="hscreen"><img src="assets/shots/cinema.webp" alt="Lanterna Cinema home screen on the XGIMI RS 30 Ultra Max: spotlight artwork, Continue watching, your apps and the top bar" width="1600" height="900"></div>
+      <div class="screen" id="hscreen"><img decoding="async" src="assets/shots/cinema.webp" srcset="assets/shots/cinema-800.webp 800w, assets/shots/cinema.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna Cinema home screen on the XGIMI RS 30 Ultra Max: spotlight artwork, Continue watching, your apps and the top bar" width="1600" height="900"></div>
     </div>
     <div class="scroll-hint"><i></i>Scroll</div>
   </div>
@@ -285,12 +307,12 @@ footer a{color:var(--sub)}
     </div>
     <div class="frame" id="frame">
       <img class="on" src="assets/shots/cinema.webp" alt="Cinema layout">
-      <img src="assets/shots/posters.webp" alt="Posters layout">
-      <img src="assets/shots/minimal.webp" alt="Minimal layout">
-      <img src="assets/shots/metro-watching.webp" alt="Metro layout: watching page">
-      <img src="assets/shots/metro-youtube.webp" alt="Metro layout: YouTube page">
-      <img src="assets/shots/metro.webp" alt="Metro layout: apps page">
-      <img src="assets/shots/metro-discover.webp" alt="Metro layout: discover page">
+      <img decoding="async" src="assets/shots/posters.webp" srcset="assets/shots/posters-800.webp 800w, assets/shots/posters.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Posters layout">
+      <img decoding="async" src="assets/shots/minimal.webp" srcset="assets/shots/minimal-800.webp 800w, assets/shots/minimal.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Minimal layout">
+      <img decoding="async" src="assets/shots/metro-watching.webp" srcset="assets/shots/metro-watching-800.webp 800w, assets/shots/metro-watching.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: watching page">
+      <img decoding="async" src="assets/shots/metro-youtube.webp" srcset="assets/shots/metro-youtube-800.webp 800w, assets/shots/metro-youtube.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: YouTube page">
+      <img decoding="async" src="assets/shots/metro.webp" srcset="assets/shots/metro-800.webp 800w, assets/shots/metro.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: apps page">
+      <img decoding="async" src="assets/shots/metro-discover.webp" srcset="assets/shots/metro-discover-800.webp 800w, assets/shots/metro-discover.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: discover page">
     </div>
   </div>
 </div></section>
@@ -310,8 +332,8 @@ footer a{color:var(--sub)}
       </ul>
     </div>
     <div class="stack reveal d2">
-      <div class="shot tilt"><img src="assets/shots/metro-watching.webp" alt="Continue watching with progress"></div>
-      <div class="shot tilt"><img src="assets/shots/title.webp" alt="Title sheet with rating and Trakt actions"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/metro-watching.webp" srcset="assets/shots/metro-watching-800.webp 800w, assets/shots/metro-watching.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Continue watching with progress"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/title.webp" srcset="assets/shots/title-800.webp 800w, assets/shots/title.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Title sheet with rating and Trakt actions"></div>
     </div>
   </div>
   <div class="feat flip">
@@ -326,7 +348,7 @@ footer a{color:var(--sub)}
         <li>Say "search YouTube for lofi" and it opens the results</li>
       </ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img src="assets/shots/youtube.webp" alt="YouTube continue watching row on Lanterna's home screen"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/youtube.webp" srcset="assets/shots/youtube-800.webp 800w, assets/shots/youtube.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="YouTube continue watching row on Lanterna's home screen"></div></div>
   </div>
   <div class="feat">
     <div class="txt reveal">
@@ -340,7 +362,7 @@ footer a{color:var(--sub)}
         <li>Search by remote, voice or your phone's keyboard</li>
       </ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img src="assets/shots/pick.webp" alt="Picked for you: three comedy picks under two hours"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/pick.webp" srcset="assets/shots/pick-800.webp 800w, assets/shots/pick.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Picked for you: three comedy picks under two hours"></div></div>
   </div>
 </div></section>
 
@@ -379,8 +401,8 @@ footer a{color:var(--sub)}
       <ul class="dots"><li>Runs on the projector; nothing leaves it</li><li>Only while XGIMI Settings is open</li><li>One switch to turn it off</li></ul>
     </div>
     <div class="stack reveal d2">
-      <div class="shot tilt"><img src="assets/shots/xgimi-menu.webp" alt="XGIMI settings main menu shown in English by Lanterna's overlay"></div>
-      <div class="shot tilt"><img src="assets/shots/xgimi-page.webp" alt="XGIMI picture correction page with English overlay and tooltip"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-menu.webp" srcset="assets/shots/xgimi-menu-800.webp 800w, assets/shots/xgimi-menu.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI settings main menu shown in English by Lanterna's overlay"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-page.webp" srcset="assets/shots/xgimi-page-800.webp 800w, assets/shots/xgimi-page.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI picture correction page with English overlay and tooltip"></div>
     </div>
   </div>
   <div class="feat flip">
@@ -390,7 +412,7 @@ footer a{color:var(--sub)}
       <p>A complete English map of all 173 XGIMI settings, with what each does and a warning when it moves the picture. Choose one and Lanterna opens XGIMI Settings and steps the cursor to that exact row, the same way you would, so sub-pages keep working.</p>
       <ul class="dots"><li>Search in English or Chinese; pin the ones you use</li><li>Only moves the cursor with ▲ ▼; never changes a value</li><li>Picture-moving settings are flagged and never touched</li></ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img src="assets/shots/english.webp" alt="Lanterna's English map of XGIMI projector settings"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/english.webp" srcset="assets/shots/english-800.webp 800w, assets/shots/english.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna's English map of XGIMI projector settings"></div></div>
   </div>
 </div></section>
 
@@ -432,7 +454,7 @@ footer a{color:var(--sub)}
       <p>One button opens a panel over whatever is on screen: your four favourite toggles, volume, brightness and sleep, then tabs for sound, picture, inputs, connections and system.</p>
       <ul class="dots"><li><b>Hold the button instead for brightness or iris</b>, straight from whatever you're watching</li><li>Pin and reorder favourites: Bluetooth, sound output, English settings…</li><li>Volume adjusts in place; brightness and sleep never trap you in XGIMI's menus</li><li>Follows your layout and accent colour</li></ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img src="assets/shots/quick.webp" alt="Lanterna quick panel over the home screen"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/quick.webp" srcset="assets/shots/quick-800.webp 800w, assets/shots/quick.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna quick panel over the home screen"></div></div>
   </div>
 </div></section>
 
@@ -452,10 +474,10 @@ footer a{color:var(--sub)}
     </div>
     <div class="frame reveal d2" id="sframe">
       <img class="on" src="assets/shots/setup-welcome.webp" alt="Setup: welcome">
-      <img src="assets/shots/setup-essentials.webp" alt="Setup: essentials checklist">
-      <img src="assets/shots/setup-time.webp" alt="Setup: time zone">
-      <img src="assets/shots/setup-look.webp" alt="Setup: home look">
-      <img src="assets/shots/setup-extras.webp" alt="Setup: optional extras">
+      <img decoding="async" src="assets/shots/setup-essentials.webp" srcset="assets/shots/setup-essentials-800.webp 800w, assets/shots/setup-essentials.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: essentials checklist">
+      <img decoding="async" src="assets/shots/setup-time.webp" srcset="assets/shots/setup-time-800.webp 800w, assets/shots/setup-time.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: time zone">
+      <img decoding="async" src="assets/shots/setup-look.webp" srcset="assets/shots/setup-look-800.webp 800w, assets/shots/setup-look.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: home look">
+      <img decoding="async" src="assets/shots/setup-extras.webp" srcset="assets/shots/setup-extras-800.webp 800w, assets/shots/setup-extras.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: optional extras">
     </div>
   </div>
 </div></section>
@@ -540,7 +562,14 @@ if (RELEASED) document.querySelectorAll('.dl').forEach(b => { const a = document
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const nav = document.getElementById('nav');
-addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 30), {passive: true});
+const prog = document.getElementById('prog'); let navQ = false;
+const onScroll = () => { nav.classList.toggle('solid', scrollY > 30);
+  prog.style.transform = `scaleX(${Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight))})`; };
+addEventListener('scroll', () => { if (!navQ) { navQ = true; requestAnimationFrame(() => { navQ = false; onScroll(); }); } }, {passive: true}); onScroll();
+// Nav underline follows the section on screen.
+const links = [...document.querySelectorAll('nav .links a')];
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id)); }), {rootMargin: '-45% 0px -50% 0px'});
+links.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) spy.observe(t); });
 document.querySelectorAll('h1 .w').forEach((w, i) => w.style.animationDelay = (0.15 + i * 0.12) + 's');
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12, rootMargin: '0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
@@ -604,7 +633,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) document.querySele
   s.addEventListener('mouseleave', () => { s.style.setProperty('--ry', '0deg'); s.style.setProperty('--rx', '0deg'); });
 });
 const lb = document.getElementById('lb'), lbi = lb.querySelector('img');
-document.querySelectorAll('.shot img, .frame img').forEach(img => img.addEventListener('click', () => { lbi.src = img.src; lbi.alt = img.alt; lb.classList.add('on'); }));
+document.querySelectorAll('.shot img, .frame img').forEach(img => img.addEventListener('click', () => { lbi.src = img.currentSrc || img.src; lbi.alt = img.alt; lb.classList.add('on'); }));
 lb.addEventListener('click', () => lb.classList.remove('on'));
 addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
 // Pause looping animations while they're off screen.
