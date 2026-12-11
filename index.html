@@ -622,6 +622,7 @@ nav .navbtns{display:flex;gap:8px;align-items:center}
 <footer><div class="wrap">
   <p><b style="color:var(--text)">Lanterna</b> · free and open source (GPL-3.0) · <a href="https://ko-fi.com/ursonor99" rel="noopener">Support on Ko-fi</a> · <a href="llms.txt">llms.txt</a></p>
   <p>Lanterna is independent and is not made, endorsed or supported by XGIMI. This product uses the TMDB API but is not endorsed or certified by TMDB. Artwork in screenshots comes from TMDB and belongs to its owners.</p>
+  <p>This website counts visits with Cloudflare Web Analytics: no cookies, nothing personal. The app itself has no analytics.</p>
 </div></footer>
 
 <div id="lb"><img alt=""></div>
@@ -713,5 +714,6 @@ addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('
 const pio = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)));
 document.querySelectorAll('.hero, .marquee, .vbox, .remote, .final').forEach(el => pio.observe(el));
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81847731399a492c958343da76744dae"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
