@@ -629,7 +629,7 @@ nav .navbtns{display:flex;gap:8px;align-items:center}
 
 <script>
 // Flip to true when the code repo and release are public.
-const RELEASED = false, DL = "https://github.com/LanternaTV/lanterna/releases/latest";
+const RELEASED = true, DL = "https://github.com/LanternaTV/lanterna/releases/latest";
 if (RELEASED) document.querySelectorAll('.dl').forEach(b => { const a = document.createElement('a'); a.className = 'btn primary'; a.href = DL; a.textContent = 'Download the APK'; b.replaceWith(a); });
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
