@@ -8,14 +8,14 @@
 <meta name="keywords" content="XGIMI RS 30 Ultra Max, XGIMI RS30, XGIMI English, XGIMI China firmware English, XGIMI launcher, Android TV launcher, projector launcher, XGIMI remote remap, XGIMI voice English, XGIMI settings English, Nuvio launcher, Trakt launcher">
 <meta name="google-site-verification" content="VA1dntVmSlOLbFOSd32rVvLDvxsS_2Kj2OgFMk3lQ8Y" />
 <link rel="canonical" href="https://lanternatv.github.io/">
-<link rel="icon" href="assets/lantern.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="assets/shots/cinema.webp">
+<link rel="icon" href="assets/lantern.svg?v=20261211c" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/shots/cinema.webp?v=20261211c">
 <meta name="theme-color" content="#0b0a0a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lanterna">
 <meta property="og:title" content="Lanterna — make the China-firmware XGIMI RS 30 Ultra Max speak English">
 <meta property="og:description" content="Open-ended English voice, continue watching in Nuvio, YouTube on Home, remote remapping and English for XGIMI's Chinese menus. Free, open source, no root.">
-<meta property="og:image" content="https://lanternatv.github.io/assets/banner.png">
+<meta property="og:image" content="https://lanternatv.github.io/assets/banner.png?v=20261211c">
 <meta property="og:url" content="https://lanternatv.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -28,7 +28,7 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
   "url": "https://lanternatv.github.io/",
-  "screenshot": ["https://lanternatv.github.io/assets/shots/cinema.webp", "https://lanternatv.github.io/assets/shots/xgimi-page.webp", "https://lanternatv.github.io/assets/shots/pick.webp"],
+  "screenshot": ["https://lanternatv.github.io/assets/shots/cinema.webp?v=20261211c", "https://lanternatv.github.io/assets/shots/xgimi-page.webp?v=20261211c", "https://lanternatv.github.io/assets/shots/pick.webp?v=20261211c"],
   "description": "English home screen for the China-firmware XGIMI RS 30 Ultra Max: open-ended English voice commands (offline or online), Trakt continue watching that resumes in Nuvio, YouTube rows, a natural-language movie picker, remote button remapping, a quick panel, and English over XGIMI's Chinese settings. No root, every change reversible.",
   "featureList": ["Open-ended English voice commands that search inside any app, offline or online", "Trakt continue watching on Home that resumes in Nuvio", "YouTube subscriptions, recommended and continue watching on Home", "Natural-language movie and show picker", "Country setting for local trending rows", "Walks XGIMI's settings menu to the chosen row using on-device OCR", "Live English overlay on XGIMI's Chinese settings", "Remote button remapping with short press and hold", "Quick panel with favourites", "Guided first-run setup", "Phone remote at lanterna.local", "Picture score and true 4K test patterns"]
 }
@@ -78,13 +78,13 @@ nav .btn{padding:8px 16px;font-size:13px}
 .orbs i:nth-child(4){width:200px;height:200px;left:22%;top:18%;animation-duration:70s;animation-delay:-10s}
 .hero .glow{position:absolute;z-index:-2;width:900px;height:900px;left:50%;top:-260px;transform:translateX(-50%);background:radial-gradient(circle,rgba(230,57,70,.22),rgba(230,57,70,0) 60%);animation:breathe 6s ease-in-out infinite}
 .hero-top{text-align:center;max-width:860px;margin:0 auto}
-.hero-lamp{display:flex;justify-content:center;height:150px;margin-bottom:10px}
-.lamp{transform-origin:50% 0;animation:sway 6s ease-in-out infinite;display:flex;flex-direction:column;align-items:center}
-.lamp .s{width:2px;height:46px;background:#8a7f74}.lamp .c{width:40px;height:9px;border-radius:4px;background:var(--cream)}
-.lamp .p{width:96px;height:80px;border-radius:50%;background:var(--red);position:relative;overflow:hidden;box-shadow:0 0 60px rgba(230,57,70,.45),inset 0 -10px 24px rgba(0,0,0,.18)}
-.lamp .p::before,.lamp .p::after{content:"";position:absolute;left:0;right:0;height:5px;background:var(--bg)}
-.lamp .p::before{top:29px}.lamp .p::after{top:51px}
-.lamp .t{width:2px;height:18px;background:#8a7f74}
+.hero-lamp{display:flex;justify-content:center;height:170px;margin-bottom:6px}
+.lamp{display:block;width:96px;height:auto;transform-origin:50% 0;animation:sway 6s ease-in-out infinite;will-change:transform}
+
+
+
+
+
 .eyebrow{color:var(--red2);font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase}
 h1{font-family:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif;font-size:clamp(40px,6vw,78px);line-height:1.08;font-weight:400;margin:16px 0 20px;letter-spacing:-.5px}
 h1 b{font-weight:400;font-style:italic;color:var(--cream)}h1 .dot{color:var(--red)}
@@ -100,9 +100,10 @@ h1 .w{display:inline-block;opacity:0;transform:translateY(28px);animation:rise 1
 .screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.04),transparent 30%);pointer-events:none}
 .scroll-hint{display:flex;justify-content:center;margin-top:36px;color:var(--dim);font-size:12px;letter-spacing:.15em;text-transform:uppercase;gap:10px;align-items:center}
 .scroll-hint i{width:1px;height:28px;background:linear-gradient(var(--dim),transparent);animation:drop 2s ease-in-out infinite}
-section{position:relative;padding:120px 0;content-visibility:auto;contain-intrinsic-size:auto 900px}
+section{position:relative;padding:120px 0}
 .kicker{color:var(--red2);font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
 h2{font-family:"Iowan Old Style","Charter","Palatino Linotype",Georgia,serif;font-size:clamp(30px,3.8vw,48px);font-weight:400;line-height:1.12;margin:0 0 18px;letter-spacing:-.3px}
+h1,h2,h3,h4{text-wrap:balance}
 h2 b{font-weight:400;font-style:italic;color:var(--cream)}
 .sec-lead{color:var(--sub);max-width:720px;font-size:18px;margin:0 0 44px}
 .center{text-align:center}.center .sec-lead{margin-left:auto;margin-right:auto}
@@ -247,9 +248,18 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
   .compare{font-size:13px}.compare th,.compare td{padding:12px 6px}
 }
 @media (max-width:600px){
+  .tab{flex:none}
+  .said{min-height:2.9em}
+  .remote-wrap .rvis{order:2}
+  .map.on{transform:none}
+  .compare th:nth-child(4),.compare td:nth-child(4){display:none}
+  .compare td:first-child,.compare th:first-child{width:56%}
+  .install .card{padding:16px 18px}.install .card h4::before{display:none}.install{gap:10px}
+}
+@media (max-width:600px){
   section{padding:64px 0}.sec-lead{font-size:16px;margin-bottom:28px}h2{letter-spacing:-.5px}
-  nav.solid{background:rgba(11,10,10,.97)}
-  .hero{min-height:auto;padding-bottom:36px}.stage{margin-top:40px}.scroll-hint{display:none}.hero-lamp{height:118px}.lamp{transform-origin:50% 0;scale:.8}
+  nav.solid{background:#0b0a0a}
+  .hero{min-height:auto;padding-bottom:36px}.stage{margin-top:40px}.scroll-hint{display:none}.hero-lamp{height:140px}.lamp{width:80px}
   .lead{font-size:16px}.pills span{font-size:11.5px}
   .stats div{padding:18px}.stats b{font-size:28px}.stats span{font-size:12.5px}
   .switch{gap:16px}.tabs{gap:8px;padding:2px 2px 6px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
@@ -269,7 +279,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
 <body>
 <div id="prog"></div>
 <nav id="nav"><div class="wrap">
-  <a class="brand" href="#"><img src="assets/lantern.svg" alt="">Lanterna</a>
+  <a class="brand" href="#"><img src="assets/lantern.svg?v=20261211c" alt="">Lanterna</a>
   <div class="links"><a href="#layouts">Home</a><a href="#watching">Watching</a><a href="#voice">Voice</a><a href="#settings">English settings</a><a href="#remote">Remote</a><a href="#install">Install</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
   <span class="btn soon dl">Coming soon</span>
 </div></nav>
@@ -278,7 +288,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
   <div class="orbs" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="glow"></div>
   <div class="wrap">
     <div class="hero-top">
-      <div class="hero-lamp" aria-hidden="true"><div class="lamp"><div class="s"></div><div class="c"></div><div class="p"></div><div class="c"></div><div class="t"></div></div></div>
+      <div class="hero-lamp" aria-hidden="true"><img class="lamp" src="assets/lantern-hang.svg?v=20261211c" alt="" width="96" height="165"></div>
       <div class="eyebrow">For the XGIMI RS 30 Ultra Max · China firmware</div>
       <h1><span class="w">Your</span> <span class="w">projector,</span><br><b class="w">in&nbsp;English</b><span class="w dot">.</span></h1>
       <p class="lead reveal">The China-market RS 30 Ultra Max has a gorgeous picture, but its menus are Chinese, its settings switch back to Chinese every time they open, and the voice button only understands Mandarin. Lanterna began as a fix for one of these projectors and grew into a whole home screen: it speaks English, understands what you say, remembers what you were watching, and lets every remote button do what you want. No root, nothing flashed, everything undoable.</p>
@@ -290,7 +300,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
     </div>
     <div class="stage reveal d2">
       <div class="beam"></div>
-      <div class="screen" id="hscreen"><img decoding="async" src="assets/shots/cinema.webp" srcset="assets/shots/cinema-800.webp 800w, assets/shots/cinema.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna Cinema home screen on the XGIMI RS 30 Ultra Max: spotlight artwork, Continue watching, your apps and the top bar" width="1600" height="900"></div>
+      <div class="screen" id="hscreen"><img decoding="async" src="assets/shots/cinema.webp?v=20261211c" srcset="assets/shots/cinema-800.webp?v=20261211c 800w, assets/shots/cinema.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna Cinema home screen on the XGIMI RS 30 Ultra Max: spotlight artwork, Continue watching, your apps and the top bar" width="1600" height="900"></div>
     </div>
     <div class="scroll-hint"><i></i>Scroll</div>
   </div>
@@ -318,14 +328,14 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <button class="tab" data-imgs="6"><b>Classic</b><span>The original: a big Jump back in banner and app tiles</span><i class="bar"></i></button>
     </div>
     <div class="frame" id="frame">
-      <img class="on" src="assets/shots/cinema.webp" alt="Cinema layout">
-      <img decoding="async" src="assets/shots/posters.webp" srcset="assets/shots/posters-800.webp 800w, assets/shots/posters.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Posters layout">
-      <img decoding="async" src="assets/shots/minimal.webp" srcset="assets/shots/minimal-800.webp 800w, assets/shots/minimal.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Minimal layout">
-      <img decoding="async" src="assets/shots/metro-watching.webp" srcset="assets/shots/metro-watching-800.webp 800w, assets/shots/metro-watching.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: watching page">
-      <img decoding="async" src="assets/shots/metro-youtube.webp" srcset="assets/shots/metro-youtube-800.webp 800w, assets/shots/metro-youtube.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: YouTube page">
-      <img decoding="async" src="assets/shots/metro.webp" srcset="assets/shots/metro-800.webp 800w, assets/shots/metro.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: apps page">
-      <img decoding="async" src="assets/shots/classic.webp" srcset="assets/shots/classic-800.webp 800w, assets/shots/classic.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Classic layout: Jump back in banner, app tiles and inputs">
-      <img decoding="async" src="assets/shots/metro-discover.webp" srcset="assets/shots/metro-discover-800.webp 800w, assets/shots/metro-discover.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: discover page">
+      <img class="on" src="assets/shots/cinema.webp?v=20261211c" alt="Cinema layout">
+      <img decoding="async" src="assets/shots/posters.webp?v=20261211c" srcset="assets/shots/posters-800.webp?v=20261211c 800w, assets/shots/posters.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Posters layout">
+      <img decoding="async" src="assets/shots/minimal.webp?v=20261211c" srcset="assets/shots/minimal-800.webp?v=20261211c 800w, assets/shots/minimal.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Minimal layout">
+      <img decoding="async" src="assets/shots/metro-watching.webp?v=20261211c" srcset="assets/shots/metro-watching-800.webp?v=20261211c 800w, assets/shots/metro-watching.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: watching page">
+      <img decoding="async" src="assets/shots/metro-youtube.webp?v=20261211c" srcset="assets/shots/metro-youtube-800.webp?v=20261211c 800w, assets/shots/metro-youtube.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: YouTube page">
+      <img decoding="async" src="assets/shots/metro.webp?v=20261211c" srcset="assets/shots/metro-800.webp?v=20261211c 800w, assets/shots/metro.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: apps page">
+      <img decoding="async" src="assets/shots/classic.webp?v=20261211c" srcset="assets/shots/classic-800.webp?v=20261211c 800w, assets/shots/classic.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Classic layout: Jump back in banner, app tiles and inputs">
+      <img decoding="async" src="assets/shots/metro-discover.webp?v=20261211c" srcset="assets/shots/metro-discover-800.webp?v=20261211c 800w, assets/shots/metro-discover.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Metro layout: discover page">
     </div>
       <p class="cap" style="text-align:left;margin-top:14px">There is also an optional frosted-glass style, and the accent colour is yours to pick.</p>
   </div>
@@ -346,8 +356,8 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       </ul>
     </div>
     <div class="stack reveal d2">
-      <div class="shot tilt"><img decoding="async" src="assets/shots/metro-watching.webp" srcset="assets/shots/metro-watching-800.webp 800w, assets/shots/metro-watching.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Continue watching with progress"></div>
-      <div class="shot tilt"><img decoding="async" src="assets/shots/title.webp" srcset="assets/shots/title-800.webp 800w, assets/shots/title.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Title sheet with rating and Trakt actions"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/metro-watching.webp?v=20261211c" srcset="assets/shots/metro-watching-800.webp?v=20261211c 800w, assets/shots/metro-watching.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Continue watching with progress"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/title.webp?v=20261211c" srcset="assets/shots/title-800.webp?v=20261211c 800w, assets/shots/title.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Title sheet with rating and Trakt actions"></div>
     </div>
   </div>
   <div class="feat flip">
@@ -362,7 +372,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
         <li>Say "search YouTube for lofi" and it opens the results</li>
       </ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/youtube.webp" srcset="assets/shots/youtube-800.webp 800w, assets/shots/youtube.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="YouTube continue watching row on Lanterna's home screen"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/youtube.webp?v=20261211c" srcset="assets/shots/youtube-800.webp?v=20261211c 800w, assets/shots/youtube.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="YouTube continue watching row on Lanterna's home screen"></div></div>
   </div>
   <div class="feat">
     <div class="txt reveal">
@@ -376,7 +386,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
         <li>Search by remote, voice or your phone's keyboard</li>
       </ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/pick.webp" srcset="assets/shots/pick-800.webp 800w, assets/shots/pick.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Picked for you: three comedy picks under two hours"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/pick.webp?v=20261211c" srcset="assets/shots/pick-800.webp?v=20261211c 800w, assets/shots/pick.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Picked for you: three comedy picks under two hours"></div></div>
   </div>
 </div></section>
 
@@ -415,8 +425,8 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <ul class="dots"><li>Runs on the projector; nothing leaves it</li><li>Only while XGIMI Settings is open</li><li>One switch to turn it off</li></ul>
     </div>
     <div class="stack reveal d2">
-      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-menu.webp" srcset="assets/shots/xgimi-menu-800.webp 800w, assets/shots/xgimi-menu.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI settings main menu shown in English by Lanterna's overlay"></div>
-      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-page.webp" srcset="assets/shots/xgimi-page-800.webp 800w, assets/shots/xgimi-page.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI picture correction page with English overlay and tooltip"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-menu.webp?v=20261211c" srcset="assets/shots/xgimi-menu-800.webp?v=20261211c 800w, assets/shots/xgimi-menu.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI settings main menu shown in English by Lanterna's overlay"></div>
+      <div class="shot tilt"><img decoding="async" src="assets/shots/xgimi-page.webp?v=20261211c" srcset="assets/shots/xgimi-page-800.webp?v=20261211c 800w, assets/shots/xgimi-page.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="XGIMI picture correction page with English overlay and tooltip"></div>
     </div>
   </div>
   <div class="feat flip">
@@ -426,14 +436,14 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <p>A complete English map of all 173 XGIMI settings, with what each does and a warning when it moves the picture. Choose one and Lanterna opens XGIMI Settings and steps the cursor to that exact row, the same way you would, so sub-pages keep working.</p>
       <ul class="dots"><li>Search in English or Chinese; pin the ones you use</li><li>Only moves the cursor with ▲ ▼; never changes a value</li><li>Picture-moving settings are flagged and never touched</li></ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/english.webp" srcset="assets/shots/english-800.webp 800w, assets/shots/english.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna's English map of XGIMI projector settings"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/english.webp?v=20261211c" srcset="assets/shots/english-800.webp?v=20261211c 800w, assets/shots/english.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna's English map of XGIMI projector settings"></div></div>
   </div>
 </div></section>
 
 <section id="remote" class="band"><div class="wrap">
   <div class="remote-wrap">
     <div class="reveal rvis">
-      <div class="phone"><img decoding="async" src="assets/shots/phone-remote.webp" alt="Lanterna's phone remote at lanterna.local: D-pad, typing, voice, seek, brightness and iris" width="390" height="844"></div>
+      <div class="phone"><img decoding="async" src="assets/shots/phone-remote.webp?v=20261211c" alt="Lanterna's phone remote at lanterna.local: D-pad, typing, voice, seek, brightness and iris" width="390" height="844"></div>
       <div class="cap">The phone remote: open <b>lanterna.local</b> on your phone, no app needed</div>
     </div>
     <div class="reveal d2">
@@ -464,7 +474,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <p>Remote keys lives in Lanterna's settings: press the button you want to change, choose what it does on a tap and on a hold, done.</p>
       <ul class="dots"><li>Button tester shows the code every button sends</li><li>Pause turns every mapping off without deleting them</li><li>Push-to-talk on the mic button never leaks into the app underneath</li></ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/remote-keys.webp" srcset="assets/shots/remote-keys-800.webp 800w, assets/shots/remote-keys.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna settings: Remote keys with mappings and button tester"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/remote-keys.webp?v=20261211c" srcset="assets/shots/remote-keys-800.webp?v=20261211c 800w, assets/shots/remote-keys.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna settings: Remote keys with mappings and button tester"></div></div>
   </div>
   <div class="feat flip" style="margin-top:120px">
     <div class="txt reveal">
@@ -473,7 +483,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <p>One button opens a panel over whatever is on screen: your four favourite toggles, volume, brightness and sleep, then tabs for sound, picture, inputs, connections and system.</p>
       <ul class="dots"><li><b>Hold the button instead for brightness or iris</b>, straight from whatever you're watching</li><li>Pin and reorder favourites: Bluetooth, sound output, English settings…</li><li>Volume adjusts in place; brightness and sleep never trap you in XGIMI's menus</li><li>Follows your layout and accent colour</li></ul>
     </div>
-    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/quick.webp" srcset="assets/shots/quick-800.webp 800w, assets/shots/quick.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna quick panel over the home screen"></div></div>
+    <div class="reveal d2"><div class="shot tilt"><img decoding="async" src="assets/shots/quick.webp?v=20261211c" srcset="assets/shots/quick-800.webp?v=20261211c 800w, assets/shots/quick.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Lanterna quick panel over the home screen"></div></div>
   </div>
 </div></section>
 
@@ -496,7 +506,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       <p>After installing or updating, pressing Home can bring up XGIMI's <b>打开方式</b> ("Open with") pop-up asking which home screen to use.</p>
       <ul class="dots"><li>Select <b>Lanterna</b> (not 极米桌面, XGIMI's home)</li><li>Then <b>始终</b> ("Always"). 仅此一次 means "just once", 取消 is "cancel"</li><li>The guided setup normally sets this for you; this is only if you're asked</li></ul>
     </div>
-    <div><div class="shot" style="max-width:460px;margin:0 auto"><img decoding="async" src="assets/shots/home-chooser.webp" alt="XGIMI's Open with pop-up: choose Lanterna, then 始终 (Always)" style="aspect-ratio:auto"></div></div>
+    <div><div class="shot" style="max-width:460px;margin:0 auto"><img decoding="async" src="assets/shots/home-chooser.webp?v=20261211c" alt="XGIMI's Open with pop-up: choose Lanterna, then 始终 (Always)" style="aspect-ratio:auto"></div></div>
   </div>
 </div></section>
 
@@ -515,11 +525,11 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
       </ol>
     </div>
     <div class="frame reveal d2" id="sframe">
-      <img class="on" src="assets/shots/setup-welcome.webp" alt="Setup: welcome">
-      <img decoding="async" src="assets/shots/setup-essentials.webp" srcset="assets/shots/setup-essentials-800.webp 800w, assets/shots/setup-essentials.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: essentials checklist">
-      <img decoding="async" src="assets/shots/setup-time.webp" srcset="assets/shots/setup-time-800.webp 800w, assets/shots/setup-time.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: time zone">
-      <img decoding="async" src="assets/shots/setup-look.webp" srcset="assets/shots/setup-look-800.webp 800w, assets/shots/setup-look.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: home look">
-      <img decoding="async" src="assets/shots/setup-extras.webp" srcset="assets/shots/setup-extras-800.webp 800w, assets/shots/setup-extras.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: optional extras">
+      <img class="on" src="assets/shots/setup-welcome.webp?v=20261211c" alt="Setup: welcome">
+      <img decoding="async" src="assets/shots/setup-essentials.webp?v=20261211c" srcset="assets/shots/setup-essentials-800.webp?v=20261211c 800w, assets/shots/setup-essentials.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: essentials checklist">
+      <img decoding="async" src="assets/shots/setup-time.webp?v=20261211c" srcset="assets/shots/setup-time-800.webp?v=20261211c 800w, assets/shots/setup-time.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: time zone">
+      <img decoding="async" src="assets/shots/setup-look.webp?v=20261211c" srcset="assets/shots/setup-look-800.webp?v=20261211c 800w, assets/shots/setup-look.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: home look">
+      <img decoding="async" src="assets/shots/setup-extras.webp?v=20261211c" srcset="assets/shots/setup-extras-800.webp?v=20261211c 800w, assets/shots/setup-extras.webp?v=20261211c 1600w" sizes="(max-width: 980px) 100vw, 60vw" alt="Setup: optional extras">
     </div>
   </div>
 </div></section>
@@ -598,7 +608,7 @@ body{animation:pagein .7s ease both}@keyframes pagein{from{opacity:0}}
 </div></section>
 
 <section class="final"><div class="glow"></div><div class="wrap">
-  <div class="hero-lamp reveal" aria-hidden="true"><div class="lamp"><div class="s"></div><div class="c"></div><div class="p"></div><div class="c"></div><div class="t"></div></div></div>
+  <div class="hero-lamp reveal" aria-hidden="true"><img class="lamp" src="assets/lantern-hang.svg?v=20261211c" alt="" width="96" height="165"></div>
   <h2 class="reveal d1">Light up your <b>projector</b></h2>
   <p class="sec-lead reveal d2" style="margin:0 auto 30px">Lanterna is getting ready for its first public release.</p>
   <div class="cta reveal d3"><span class="btn soon dl">Download — <b>coming soon</b></span></div>
@@ -644,6 +654,8 @@ function cycler(items, imgs, ms) {
   const picks = items.map((t, j) => t.dataset.imgs ? t.dataset.imgs.split(',').map(Number) : [j]);
   const show = n => imgs.forEach((m, j) => m.classList.toggle('on', j === n));
   const go = k => { i = k; clearInterval(sub);
+    const strip = items[0].parentElement;
+    if (strip.scrollWidth > strip.clientWidth) strip.scrollTo({left: Math.max(0, items[k].offsetLeft - strip.offsetLeft - 16), behavior: reduce ? 'auto' : 'smooth'});
     items.forEach((t, j) => { t.classList.toggle('on', j === k); const b = t.querySelector('.bar'); if (b) { b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; } });
     const p = picks[k]; let q = 0; show(p[0]);
     if (p.length > 1 && !reduce) sub = setInterval(() => show(p[++q % p.length]), ms / p.length); };
